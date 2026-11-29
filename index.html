@@ -4,11 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vicent & Gabinet INC | Custom Cabinets & Retail Displays | Hialeah, FL</title>
-<meta name="description" content="Custom cabinets, millwork, retail displays, fixtures, gondolas, acrylic & wood fabrication in Hialeah, Florida. Fast quotes.">
+<meta name="description" content="Custom kitchen cabinets, vanities, closets, retail displays, gondolas, acrylic and wood fabrication in Hialeah, Florida. In-house CNC and laser cutting. Serving Miami-Dade, Broward and Palm Beach.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Vicent & Gabinet INC | Custom Cabinets & Retail Displays">
-<meta property="og:description" content="Premium fabrication in Hialeah, Florida. Cabinets, retail displays, gondolas, acrylic & wood.">
+<meta property="og:description" content="Premium fabrication in Hialeah, Florida. Cabinets, retail displays, gondolas, acrylic & wood. In-house CNC and laser.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/hero.jpg">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HomeAndConstructionBusiness",
+  "name":"Vicent & Gabinet INC",
+  "description":"Custom cabinets, millwork, retail displays, gondolas, acrylic and wood fabrication.",
+  "telephone":"+1-786-330-2668",
+  "email":"vicentandgabinet@gmail.com",
+  "address":{"@type":"PostalAddress","streetAddress":"924 W 22 St","addressLocality":"Hialeah","addressRegion":"FL","postalCode":"33010","addressCountry":"US"},
+  "areaServed":["Miami-Dade County","Broward County","Palm Beach County"],
+  "knowsLanguage":["en","es"]
+}
+</script>
 <style>
   :root{
     --bg:#ffffff; --bg2:#f5f5f6; --card:#ffffff; --line:#e4e4e7;
@@ -22,12 +36,13 @@
   a{color:inherit;text-decoration:none}
   .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
   section{padding:88px 0}
+  .alt{background:var(--bg2)}
   .eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
   h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
   h1{font-size:clamp(2.4rem,6vw,4.4rem)}
   h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:14px}
   h3{font-size:1.15rem;margin-bottom:6px}
-  .lead{color:var(--muted);max-width:640px;font-size:1.08rem}
+  .lead{color:var(--muted);max-width:680px;font-size:1.08rem}
   .btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;transition:.2s;cursor:pointer;font-family:inherit}
   .btn-primary{background:var(--accent);color:#fff}
   .btn-primary:hover{background:var(--accent2)}
@@ -36,13 +51,16 @@
 
   .topbar{background:#111;font-size:.82rem;color:#c9c9cf}
   .topbar .wrap{display:flex;justify-content:flex-end;gap:22px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+  .topbar .links{display:flex;gap:22px;flex-wrap:wrap}
   .topbar a:hover{color:var(--accent)}
 
   header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-  .logo{display:flex;align-items:center;gap:12px;font-weight:700}
+  .logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.1rem}
   .logo img{height:50px;width:auto}
-  nav ul{display:flex;gap:26px;list-style:none;font-size:.92rem;color:var(--muted)}
+  .logo .txt{display:none}
+  .logo .txt b{color:var(--accent)}
+  nav ul{display:flex;gap:24px;list-style:none;font-size:.92rem;color:var(--muted)}
   nav a:hover{color:var(--text)}
   .nav-right{display:flex;align-items:center;gap:12px}
   .lang{background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 10px;font-size:.8rem;cursor:pointer}
@@ -64,44 +82,91 @@
   .hero.has-photo .btn-ghost{color:#fff;border-color:rgba(255,255,255,.55)}
   .hero.has-photo .btn-ghost:hover{background:#fff;color:#111;border-color:#fff}
 
+  /* Franja de confianza */
+  .trust{background:#111;color:#fff;padding:26px 0}
+  .trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .trust div{display:flex;gap:12px;align-items:flex-start}
+  .trust .ico{color:var(--accent);font-size:1.3rem;line-height:1.2}
+  .trust b{display:block;font-size:.95rem}
+  .trust span{color:#b9b9c0;font-size:.85rem}
+
   /* Residencial / Comercial */
   .two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}
-  .world{position:relative;overflow:hidden;border-radius:var(--radius);min-height:320px;display:flex;flex-direction:column;justify-content:flex-end;padding:32px;color:#fff;background:linear-gradient(135deg,#2b2b31,#0f0f11);transition:transform .25s,box-shadow .25s}
+  .world{position:relative;overflow:hidden;border-radius:var(--radius);min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;padding:32px;color:#fff;background:linear-gradient(135deg,#2b2b31,#0f0f11);transition:transform .25s,box-shadow .25s}
   .world:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.25)}
   .world .cover{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .5s}
   .world:hover .cover{transform:scale(1.05)}
-  .world::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(0,0,0,.82),rgba(0,0,0,.15) 70%)}
+  .world::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,.15) 70%)}
   .world>*:not(.cover){position:relative;z-index:2}
   .world h3{font-size:1.7rem;margin-bottom:6px}
-  .world p{color:#e4e4e8;margin-bottom:14px;max-width:420px}
+  .world p{color:#e4e4e8;margin-bottom:10px;max-width:440px}
+  .world ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+  .world li{font-size:.78rem;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 10px}
   .world .more{color:#fff;font-weight:700;border-bottom:2px solid var(--accent);align-self:flex-start;padding-bottom:2px}
 
   .about{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}
   .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
   .panel p{color:var(--muted);margin-top:8px}
   .panel .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+  .checks{list-style:none;margin-top:16px;display:grid;gap:8px}
+  .checks li{padding-left:26px;position:relative;color:var(--muted)}
+  .checks li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
 
   .cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+  .cols4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:.25s}
   a.card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.08)}
   .card .ico{font-size:1.7rem;color:var(--accent);margin-bottom:10px}
   .card p{color:var(--muted);font-size:.95rem;margin-bottom:12px}
   .card .more{color:var(--accent);font-weight:600;font-size:.9rem}
+  .card .kicker{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
 
-  .filters{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+  /* Proceso */
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:34px;counter-reset:s}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative}
+  .step::before{counter-increment:s;content:"0" counter(s);display:block;font-size:1.9rem;font-weight:800;color:var(--accent);margin-bottom:8px}
+  .step p{color:var(--muted);font-size:.92rem}
+
+  /* Materiales */
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .chip{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:.9rem}
+
+  /* Galería */
+  .filters{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;align-items:center}
   .filters button{background:none;border:1px solid var(--line);color:var(--text);border-radius:999px;padding:9px 20px;font:inherit;font-size:.92rem;font-weight:600;cursor:pointer;transition:.2s}
   .filters button:hover{border-color:var(--accent);color:var(--accent)}
   .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .filters .count{color:var(--muted);font-size:.85rem;margin-left:6px}
   .empty{display:none;margin-top:30px;color:var(--muted)}
   .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px}
-  .gallery button{padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card);cursor:zoom-in;aspect-ratio:1/1}
+  .gallery button{padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg2);cursor:zoom-in;aspect-ratio:1/1}
   .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
   .gallery button:hover img{transform:scale(1.05)}
+  .loadmore{display:none;margin:28px auto 0}
+  .loading{margin-top:20px;color:var(--muted);font-size:.9rem}
 
-  .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+  .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
   .lightbox.on{display:flex}
-  .lightbox img{max-height:90vh;max-width:92vw;border-radius:10px}
-  .lightbox .x{position:absolute;top:16px;right:20px;color:#fff;font-size:2rem;background:none;border:0;cursor:pointer}
+  .lightbox img{max-height:86vh;max-width:88vw;border-radius:10px}
+  .lightbox button{position:absolute;color:#fff;background:rgba(255,255,255,.08);border:0;cursor:pointer;border-radius:999px;width:48px;height:48px;font-size:1.6rem;display:flex;align-items:center;justify-content:center}
+  .lightbox button:hover{background:var(--accent)}
+  .lightbox .x{top:16px;right:16px}
+  .lightbox .prev{left:16px;top:50%;transform:translateY(-50%)}
+  .lightbox .next{right:16px;top:50%;transform:translateY(-50%)}
+  .lightbox .ctr{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#ccc;font-size:.85rem}
+
+  /* FAQ */
+  .faq{margin-top:30px;display:grid;gap:12px;max-width:860px}
+  .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px}
+  .faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+  .faq summary::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1}
+  .faq details[open] summary::after{content:"–"}
+  .faq details p{color:var(--muted);margin-top:10px}
+
+  /* CTA */
+  .cta{background:linear-gradient(120deg,#111,#2a0000);color:#fff;border-radius:var(--radius);padding:48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  .cta p{color:#d6d6dc;max-width:560px;margin-top:6px}
+  .cta .btn-ghost{color:#fff;border-color:rgba(255,255,255,.5)}
 
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:30px}
   .info-list{list-style:none;display:grid;gap:16px;margin-bottom:22px}
@@ -109,16 +174,26 @@
   .info-list a:hover{color:var(--accent)}
   .map{border:1px solid var(--line);border-radius:var(--radius);width:100%;height:240px;filter:grayscale(.15)}
   form{display:grid;gap:12px}
-  input,textarea{width:100%;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:13px 14px;font:inherit}
-  input:focus,textarea:focus{outline:none;border-color:var(--accent)}
+  .frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  input,textarea,select{width:100%;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:13px 14px;font:inherit}
+  input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent)}
   textarea{min-height:130px;resize:vertical}
   .note{color:var(--muted);font-size:.85rem}
 
-  footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:.88rem}
-  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer{background:#111;color:#b9b9c0;padding:56px 0 26px;font-size:.9rem}
+  .fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:30px}
+  footer h4{color:#fff;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+  footer ul{list-style:none;display:grid;gap:8px}
+  footer a:hover{color:#fff}
+  .fbottom{border-top:1px solid #2a2a2e;margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.82rem}
 
   .wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#06310f;font-weight:700;border-radius:999px;padding:13px 20px;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:60}
 
+  @media(max-width:1000px){
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .cols4,.trust .wrap{grid-template-columns:repeat(2,1fr)}
+    .fcols{grid-template-columns:1fr 1fr}
+  }
   @media(max-width:900px){
     section{padding:64px 0}
     nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:18px 20px}
@@ -129,10 +204,12 @@
     .cols3{grid-template-columns:1fr}
     .gallery{grid-template-columns:repeat(3,1fr)}
     .nav-right .btn{display:none}
+    .cta{padding:32px}
   }
   @media(max-width:560px){
     .gallery{grid-template-columns:repeat(2,1fr)}
     .topbar .wrap{justify-content:center}
+    .steps,.cols4,.trust .wrap,.fcols,.frow{grid-template-columns:1fr}
   }
 </style>
 </head>
@@ -140,8 +217,10 @@
 
 <div class="topbar">
   <div class="wrap">
-    <a href="mailto:vicentandgabinet@gmail.com">vicentandgabinet@gmail.com</a>
-    <a href="tel:+17863302668">+1 786-330-2668</a>
+    <div class="links">
+      <a href="mailto:vicentandgabinet@gmail.com">vicentandgabinet@gmail.com</a>
+      <a href="tel:+17863302668">+1 786-330-2668</a>
+    </div>
   </div>
 </div>
 
@@ -154,10 +233,10 @@
       <ul>
         <li><a href="#catalog" data-go="residential" data-en="Residential" data-es="Residencial">Residential</a></li>
         <li><a href="#catalog" data-go="commercial" data-en="Commercial" data-es="Comercial">Commercial</a></li>
-        <li><a href="#products" data-en="Top Products" data-es="Productos">Top Products</a></li>
         <li><a href="#services" data-en="Services" data-es="Servicios">Services</a></li>
-        <li><a href="#industries" data-en="Industries" data-es="Industrias">Industries</a></li>
-        <li><a href="#catalog" data-en="Portfolio" data-es="Portafolio">Portfolio</a></li>
+        <li><a href="#process" data-en="Process" data-es="Proceso">Process</a></li>
+        <li><a href="#catalog" data-go="all" data-en="Portfolio" data-es="Portafolio">Portfolio</a></li>
+        <li><a href="#faq" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
         <li><a href="#contact" data-en="Contact" data-es="Contacto">Contact</a></li>
       </ul>
     </nav>
@@ -176,21 +255,32 @@
     <div class="wrap">
       <p class="eyebrow" data-en="Premium fabrication in Hialeah, Florida" data-es="Fabricación premium en Hialeah, Florida">Premium fabrication in Hialeah, Florida</p>
       <h1 data-en="Custom Cabinets &amp; Retail Displays" data-es="Gabinetes a medida y exhibidores retail">Custom Cabinets &amp; Retail Displays</h1>
-      <p class="lead" data-en="Where quality and precision meet innovation. Cabinets, millwork, fixtures, gondolas, acrylic and wood fabrication for residential and commercial clients."
-         data-es="Donde la calidad y la precisión se encuentran con la innovación. Gabinetes, carpintería, fixtures, góndolas y fabricación en acrílico y madera para clientes residenciales y comerciales.">Where quality and precision meet innovation. Cabinets, millwork, fixtures, gondolas, acrylic and wood fabrication for residential and commercial clients.</p>
+      <p class="lead" data-en="Designed, cut and built in our own shop. Kitchens, vanities, closets, gondolas, counters and acrylic displays — made with CNC precision for homes, stores and businesses across South Florida."
+         data-es="Diseñados, cortados y fabricados en nuestro propio taller. Cocinas, vanities, closets, góndolas, mostradores y exhibidores en acrílico — hechos con precisión CNC para hogares, tiendas y negocios en todo el sur de Florida.">Designed, cut and built in our own shop. Kitchens, vanities, closets, gondolas, counters and acrylic displays — made with CNC precision for homes, stores and businesses across South Florida.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#catalog" data-en="View Portfolio" data-es="Ver portafolio">View Portfolio</a>
-        <a class="btn btn-ghost" href="#contact" data-en="Get a Quote" data-es="Pedir cotización">Get a Quote</a>
+        <a class="btn btn-primary" href="#contact" data-en="Get a Free Quote" data-es="Cotización gratis">Get a Free Quote</a>
+        <a class="btn btn-ghost" href="#catalog" data-go="all" data-en="View Portfolio" data-es="Ver portafolio">View Portfolio</a>
         <a class="btn btn-ghost" href="https://wa.me/17863302668" target="_blank" rel="noopener">WhatsApp</a>
       </div>
       <div class="hero-tags">
-        <span class="tag" data-en="Cabinets" data-es="Gabinetes">Cabinets</span>
-        <span class="tag" data-en="Retail displays" data-es="Exhibidores retail">Retail displays</span>
-        <span class="tag" data-en="Acrylic &amp; wood" data-es="Acrílico y madera">Acrylic &amp; wood</span>
+        <span class="tag" data-en="Kitchen cabinets" data-es="Gabinetes de cocina">Kitchen cabinets</span>
+        <span class="tag" data-en="Bathroom vanities" data-es="Vanities de baño">Bathroom vanities</span>
+        <span class="tag" data-en="Retail gondolas" data-es="Góndolas retail">Retail gondolas</span>
+        <span class="tag" data-en="Acrylic displays" data-es="Exhibidores en acrílico">Acrylic displays</span>
         <span class="tag">CNC &amp; Laser</span>
       </div>
     </div>
   </section>
+
+  <!-- CONFIANZA -->
+  <div class="trust">
+    <div class="wrap">
+      <div><span class="ico">⚙</span><p><b data-en="In-house CNC &amp; laser" data-es="CNC y láser propios">In-house CNC &amp; laser</b><span data-en="Precise cuts, consistent results" data-es="Cortes precisos, resultados consistentes">Precise cuts, consistent results</span></p></div>
+      <div><span class="ico">⌂</span><p><b data-en="Local manufacturer" data-es="Fabricante local">Local manufacturer</b><span data-en="Built in Hialeah, FL" data-es="Hecho en Hialeah, FL">Built in Hialeah, FL</span></p></div>
+      <div><span class="ico">✓</span><p><b data-en="Design to install" data-es="Del diseño a la instalación">Design to install</b><span data-en="One team, one point of contact" data-es="Un equipo, un solo contacto">One team, one point of contact</span></p></div>
+      <div><span class="ico">✆</span><p><b data-en="English &amp; Español" data-es="Español e inglés">English &amp; Español</b><span data-en="Fast replies on WhatsApp" data-es="Respuesta rápida por WhatsApp">Fast replies on WhatsApp</span></p></div>
+    </div>
+  </div>
 
   <!-- RESIDENCIAL / COMERCIAL -->
   <section id="worlds">
@@ -198,37 +288,48 @@
       <p class="eyebrow" data-en="Two worlds, one standard" data-es="Dos mundos, un estándar">Two worlds, one standard</p>
       <h2 data-en="What are we building together?" data-es="¿Qué construimos juntos?">What are we building together?</h2>
       <div class="two">
-        <a class="world" href="#catalog" data-go="residential" data-cover="assets/img/catalog/residential/01.jpg">
+        <a class="world" href="#catalog" data-go="residential" data-cover="residential">
           <div class="cover"></div>
           <h3 data-en="Residential" data-es="Residencial">Residential</h3>
-          <p data-en="Kitchens, closets, vanities, custom carpentry and built-ins for your home." data-es="Cocinas, closets, vanities, carpintería a medida y muebles empotrados para tu hogar.">Kitchens, closets, vanities, custom carpentry and built-ins for your home.</p>
-          <span class="more" data-en="Explore →" data-es="Explorar →">Explore →</span>
+          <p data-en="Cabinetry and built-ins made to fit your space, your style and your budget." data-es="Gabinetes y muebles empotrados hechos a la medida de tu espacio, tu estilo y tu presupuesto.">Cabinetry and built-ins made to fit your space, your style and your budget.</p>
+          <ul>
+            <li data-en="Kitchens" data-es="Cocinas">Kitchens</li><li data-en="Vanities" data-es="Vanities">Vanities</li><li data-en="Closets" data-es="Closets">Closets</li><li data-en="Entertainment centers" data-es="Centros de entretenimiento">Entertainment centers</li><li data-en="Laundry rooms" data-es="Lavanderías">Laundry rooms</li>
+          </ul>
+          <span class="more" data-en="See residential work →" data-es="Ver trabajos residenciales →">See residential work →</span>
         </a>
-        <a class="world" href="#catalog" data-go="commercial" data-cover="assets/img/catalog/commercial/01.jpg">
+        <a class="world" href="#catalog" data-go="commercial" data-cover="commercial">
           <div class="cover"></div>
           <h3 data-en="Commercial" data-es="Comercial">Commercial</h3>
-          <p data-en="Retail displays, gondolas, counters and fixtures for stores, offices and showrooms." data-es="Exhibidores retail, góndolas, mostradores y fixtures para tiendas, oficinas y showrooms.">Retail displays, gondolas, counters and fixtures for stores, offices and showrooms.</p>
-          <span class="more" data-en="Explore →" data-es="Explorar →">Explore →</span>
+          <p data-en="Fixtures and displays that organize product, guide customers and represent your brand." data-es="Fixtures y exhibidores que organizan el producto, guían al cliente y representan tu marca.">Fixtures and displays that organize product, guide customers and represent your brand.</p>
+          <ul>
+            <li data-en="Gondolas" data-es="Góndolas">Gondolas</li><li data-en="Acrylic displays" data-es="Exhibidores acrílicos">Acrylic displays</li><li data-en="Counters" data-es="Mostradores">Counters</li><li data-en="Reception desks" data-es="Recepciones">Reception desks</li><li data-en="Signage" data-es="Letreros">Signage</li>
+          </ul>
+          <span class="more" data-en="See commercial work →" data-es="Ver trabajos comerciales →">See commercial work →</span>
         </a>
       </div>
     </div>
   </section>
 
   <!-- ABOUT -->
-  <section>
+  <section class="alt">
     <div class="wrap">
-      <p class="eyebrow" data-en="From Vicent &amp; Gabinet" data-es="Desde Vicent &amp; Gabinet">From Vicent &amp; Gabinet</p>
+      <p class="eyebrow" data-en="About Vicent &amp; Gabinet" data-es="Sobre Vicent &amp; Gabinet">About Vicent &amp; Gabinet</p>
       <h2 data-en="Where quality and precision meet innovation" data-es="Calidad y precisión con innovación">Where quality and precision meet innovation</h2>
       <div class="about">
         <div class="panel">
-          <h3 data-en="Custom builds, premium finish" data-es="A medida, acabado premium">Custom builds, premium finish</h3>
-          <p data-en="We manufacture custom cabinets, retail fixtures, and branded displays for residential and commercial clients. We focus on clean detailing, solid construction, and reliable delivery."
-             data-es="Fabricamos gabinetes a medida, fixtures para retail y exhibidores de marca para clientes residenciales y comerciales. Nos enfocamos en detalles limpios, construcción sólida y entregas confiables.">We manufacture custom cabinets, retail fixtures, and branded displays for residential and commercial clients. We focus on clean detailing, solid construction, and reliable delivery.</p>
+          <h3 data-en="We make it ourselves" data-es="Lo fabricamos nosotros mismos">We make it ourselves</h3>
+          <p data-en="Every project is drawn, cut and assembled in our Hialeah shop. Owning the full process — from CNC machining and laser cutting to assembly and installation — lets us control quality, keep tolerances tight and deliver on schedule."
+             data-es="Cada proyecto se dibuja, se corta y se ensambla en nuestro taller de Hialeah. Controlar todo el proceso — desde el maquinado CNC y el corte láser hasta el ensamble y la instalación — nos permite cuidar la calidad, mantener medidas exactas y entregar a tiempo.">Every project is drawn, cut and assembled in our Hialeah shop. Owning the full process — from CNC machining and laser cutting to assembly and installation — lets us control quality, keep tolerances tight and deliver on schedule.</p>
+          <ul class="checks">
+            <li data-en="Clean detailing and solid construction" data-es="Detalles limpios y construcción sólida">Clean detailing and solid construction</li>
+            <li data-en="Clear written quotes before we start" data-es="Cotización clara por escrito antes de empezar">Clear written quotes before we start</li>
+            <li data-en="One-off pieces or repeat runs for multiple locations" data-es="Piezas únicas o producciones repetidas para varias sucursales">One-off pieces or repeat runs for multiple locations</li>
+          </ul>
         </div>
         <div class="panel">
-          <h3 data-en="Based in Hialeah, Florida" data-es="Con base en Hialeah, Florida">Based in Hialeah, Florida</h3>
-          <p data-en="Serving local projects and shipping where needed. If you have drawings, measurements, or reference photos, we can quote quickly."
-             data-es="Atendemos proyectos locales y enviamos donde se necesite. Si tienes planos, medidas o fotos de referencia, cotizamos rápido.">Serving local projects and shipping where needed. If you have drawings, measurements, or reference photos, we can quote quickly.</p>
+          <h3 data-en="Based in Hialeah, serving South Florida" data-es="En Hialeah, sirviendo al sur de Florida">Based in Hialeah, serving South Florida</h3>
+          <p data-en="We install throughout Miami-Dade, Broward and Palm Beach, and ship retail fixtures where needed. Send us drawings, measurements or reference photos and we'll get back to you quickly with options and pricing."
+             data-es="Instalamos en Miami-Dade, Broward y Palm Beach, y enviamos fixtures retail donde se necesite. Envíanos planos, medidas o fotos de referencia y te respondemos rápido con opciones y precios.">We install throughout Miami-Dade, Broward and Palm Beach, and ship retail fixtures where needed. Send us drawings, measurements or reference photos and we'll get back to you quickly with options and pricing.</p>
           <div class="row">
             <a class="btn btn-primary" href="https://wa.me/17863302668" target="_blank" rel="noopener">WhatsApp</a>
             <a class="btn btn-ghost" href="mailto:vicentandgabinet@gmail.com">Email</a>
@@ -239,41 +340,76 @@
     </div>
   </section>
 
-  <!-- TOP PRODUCTS -->
-  <section id="products" style="background:var(--bg2)">
+  <!-- PRODUCTS -->
+  <section id="products">
     <div class="wrap">
-      <p class="eyebrow" data-en="Top Products" data-es="Productos principales">Top Products</p>
-      <h2 data-en="Browse our most requested builds" data-es="Nuestros trabajos más solicitados">Browse our most requested builds</h2>
+      <p class="eyebrow" data-en="What we build" data-es="Lo que fabricamos">What we build</p>
+      <h2 data-en="Our most requested builds" data-es="Nuestros trabajos más solicitados">Our most requested builds</h2>
       <div class="cols3">
-        <a class="card" href="#catalog"><div class="ico">▤</div><h3 data-en="Cabinets" data-es="Gabinetes">Cabinets</h3><p data-en="Kitchens, vanities, closets, built-ins." data-es="Cocinas, vanities, closets y muebles empotrados.">Kitchens, vanities, closets, built-ins.</p><span class="more" data-en="See Portfolio →" data-es="Ver portafolio →">See Portfolio →</span></a>
-        <a class="card" href="#catalog"><div class="ico">▥</div><h3 data-en="Retail Displays" data-es="Exhibidores retail">Retail Displays</h3><p data-en="Gondolas, stockers, islands, outposts." data-es="Góndolas, stockers, islas y puntos de exhibición.">Gondolas, stockers, islands, outposts.</p><span class="more" data-en="See Portfolio →" data-es="Ver portafolio →">See Portfolio →</span></a>
-        <a class="card" href="#catalog"><div class="ico">✦</div><h3 data-en="Custom / Branding" data-es="Personalizados / Branding">Custom / Branding</h3><p data-en="Feature walls, trims, letters, plaques." data-es="Paredes de acento, molduras, letras y placas.">Feature walls, trims, letters, plaques.</p><span class="more" data-en="See Portfolio →" data-es="Ver portafolio →">See Portfolio →</span></a>
+        <a class="card" href="#catalog" data-go="residential"><p class="kicker" data-en="Residential" data-es="Residencial">Residential</p><h3 data-en="Kitchen Cabinets" data-es="Gabinetes de cocina">Kitchen Cabinets</h3><p data-en="Shaker, flat-panel and modern styles. Soft-close hardware, pantry pull-outs, islands and full-height uppers." data-es="Estilos shaker, lisos y modernos. Herrajes de cierre suave, despensas extraíbles, islas y gabinetes altos hasta el techo.">Shaker, flat-panel and modern styles. Soft-close hardware, pantry pull-outs, islands and full-height uppers.</p><span class="more" data-en="See work →" data-es="Ver trabajos →">See work →</span></a>
+        <a class="card" href="#catalog" data-go="residential"><p class="kicker" data-en="Residential" data-es="Residencial">Residential</p><h3 data-en="Vanities &amp; Bathrooms" data-es="Vanities y baños">Vanities &amp; Bathrooms</h3><p data-en="Floating and floor-standing vanities, linen towers and medicine cabinets built for humid Florida bathrooms." data-es="Vanities flotantes y de piso, torres de toallas y botiquines pensados para los baños húmedos de Florida.">Floating and floor-standing vanities, linen towers and medicine cabinets built for humid Florida bathrooms.</p><span class="more" data-en="See work →" data-es="Ver trabajos →">See work →</span></a>
+        <a class="card" href="#catalog" data-go="residential"><p class="kicker" data-en="Residential" data-es="Residencial">Residential</p><h3 data-en="Closets &amp; Built-ins" data-es="Closets y empotrados">Closets &amp; Built-ins</h3><p data-en="Walk-in and reach-in closets, wall units, TV centers, laundry and home office storage." data-es="Closets walk-in y de pared, muebles de pared, centros de TV, lavanderías y almacenaje para oficina en casa.">Walk-in and reach-in closets, wall units, TV centers, laundry and home office storage.</p><span class="more" data-en="See work →" data-es="Ver trabajos →">See work →</span></a>
+        <a class="card" href="#catalog" data-go="commercial"><p class="kicker" data-en="Commercial" data-es="Comercial">Commercial</p><h3 data-en="Gondolas &amp; Shelving" data-es="Góndolas y estanterías">Gondolas &amp; Shelving</h3><p data-en="Center-floor gondolas, wall units, end caps and islands sized to your floor plan and product." data-es="Góndolas centrales, muebles de pared, cabeceras e islas a la medida de tu plano y tu producto.">Center-floor gondolas, wall units, end caps and islands sized to your floor plan and product.</p><span class="more" data-en="See work →" data-es="Ver trabajos →">See work →</span></a>
+        <a class="card" href="#catalog" data-go="commercial"><p class="kicker" data-en="Commercial" data-es="Comercial">Commercial</p><h3 data-en="Acrylic Displays" data-es="Exhibidores en acrílico">Acrylic Displays</h3><p data-en="Countertop displays, risers, organizers, sign holders and branded POP pieces — laser cut and engraved." data-es="Exhibidores de mostrador, elevadores, organizadores, portaletreros y piezas POP con tu marca — cortados y grabados con láser.">Countertop displays, risers, organizers, sign holders and branded POP pieces — laser cut and engraved.</p><span class="more" data-en="See work →" data-es="Ver trabajos →">See work →</span></a>
+        <a class="card" href="#catalog" data-go="commercial"><p class="kicker" data-en="Commercial" data-es="Comercial">Commercial</p><h3 data-en="Counters &amp; Branding" data-es="Mostradores y branding">Counters &amp; Branding</h3><p data-en="Checkout counters, reception desks, feature walls, dimensional letters and plaques." data-es="Mostradores de caja, recepciones, paredes de acento, letras corpóreas y placas.">Checkout counters, reception desks, feature walls, dimensional letters and plaques.</p><span class="more" data-en="See work →" data-es="Ver trabajos →">See work →</span></a>
       </div>
     </div>
   </section>
 
   <!-- SERVICES -->
-  <section id="services">
+  <section id="services" class="alt">
     <div class="wrap">
-      <p class="eyebrow" data-en="Services" data-es="Servicios">Services</p>
+      <p class="eyebrow" data-en="Services &amp; capabilities" data-es="Servicios y capacidades">Services &amp; capabilities</p>
       <h2 data-en="End-to-end delivery from concept to install" data-es="De la idea a la instalación">End-to-end delivery from concept to install</h2>
-      <div class="cols3">
-        <div class="card"><div class="ico">⬚</div><h3 data-en="Custom Fabrication" data-es="Fabricación a medida">Custom Fabrication</h3><p data-en="Wood, laminate, mixed materials—built to spec." data-es="Madera, laminados y materiales mixtos, hechos según tus especificaciones.">Wood, laminate, mixed materials—built to spec.</p></div>
-        <div class="card"><div class="ico">◫</div><h3 data-en="Design Support" data-es="Apoyo en diseño">Design Support</h3><p data-en="We work from sketches, CAD, photos, or measurements." data-es="Trabajamos con bocetos, CAD, fotos o medidas.">We work from sketches, CAD, photos, or measurements.</p></div>
-        <div class="card"><div class="ico">▦</div><h3 data-en="Installation" data-es="Instalación">Installation</h3><p data-en="Professional install with clean finishing and alignment." data-es="Instalación profesional con acabado limpio y buena alineación.">Professional install with clean finishing and alignment.</p></div>
+      <div class="cols4">
+        <div class="card"><div class="ico">◫</div><h3 data-en="Design &amp; Drawings" data-es="Diseño y planos">Design &amp; Drawings</h3><p data-en="We work from sketches, CAD files, photos or site measurements and prepare shop drawings for approval." data-es="Trabajamos con bocetos, archivos CAD, fotos o medidas en sitio y preparamos planos de taller para tu aprobación.">We work from sketches, CAD files, photos or site measurements and prepare shop drawings for approval.</p></div>
+        <div class="card"><div class="ico">⚙</div><h3 data-en="CNC Machining" data-es="Maquinado CNC">CNC Machining</h3><p data-en="Large-format CNC router with automatic tool changer for repeatable, accurate parts in wood, MDF, plywood and plastics." data-es="Router CNC de gran formato con cambiador automático de herramientas para piezas exactas y repetibles en madera, MDF, plywood y plásticos.">Large-format CNC router with automatic tool changer for repeatable, accurate parts in wood, MDF, plywood and plastics.</p></div>
+        <div class="card"><div class="ico">✦</div><h3 data-en="Laser Cutting &amp; Engraving" data-es="Corte y grabado láser">Laser Cutting &amp; Engraving</h3><p data-en="Clean edges and fine detail for acrylic, logos, lettering and decorative panels." data-es="Bordes limpios y detalle fino para acrílico, logos, letras y paneles decorativos.">Clean edges and fine detail for acrylic, logos, lettering and decorative panels.</p></div>
+        <div class="card"><div class="ico">▦</div><h3 data-en="Installation" data-es="Instalación">Installation</h3><p data-en="Our own crew delivers and installs, leveling, aligning and finishing every piece on site." data-es="Nuestro propio equipo entrega e instala, nivelando, alineando y terminando cada pieza en sitio.">Our own crew delivers and installs, leveling, aligning and finishing every piece on site.</p></div>
+      </div>
+      <div class="panel" style="margin-top:20px">
+        <h3 data-en="Materials we work with" data-es="Materiales con los que trabajamos">Materials we work with</h3>
+        <div class="chips">
+          <span class="chip" data-en="Plywood" data-es="Plywood">Plywood</span>
+          <span class="chip">MDF</span>
+          <span class="chip" data-en="Melamine &amp; laminate" data-es="Melamina y laminados">Melamine &amp; laminate</span>
+          <span class="chip" data-en="Solid wood" data-es="Madera sólida">Solid wood</span>
+          <span class="chip" data-en="Wood veneer" data-es="Chapa de madera">Wood veneer</span>
+          <span class="chip" data-en="Clear, color &amp; frosted acrylic" data-es="Acrílico transparente, de color y esmerilado">Clear, color &amp; frosted acrylic</span>
+          <span class="chip">PVC</span>
+          <span class="chip" data-en="Soft-close hardware" data-es="Herrajes de cierre suave">Soft-close hardware</span>
+          <span class="chip" data-en="LED lighting" data-es="Iluminación LED">LED lighting</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <p class="eyebrow" data-en="How we work" data-es="Cómo trabajamos">How we work</p>
+      <h2 data-en="A clear process, start to finish" data-es="Un proceso claro, de principio a fin">A clear process, start to finish</h2>
+      <p class="lead" data-en="No surprises. You know what you're getting, what it costs and when it arrives." data-es="Sin sorpresas. Sabes qué recibes, cuánto cuesta y cuándo llega.">No surprises. You know what you're getting, what it costs and when it arrives.</p>
+      <div class="steps">
+        <div class="step"><h3 data-en="Consultation" data-es="Consulta">Consultation</h3><p data-en="Tell us about the project by WhatsApp, phone or email. Photos and rough measurements help." data-es="Cuéntanos del proyecto por WhatsApp, teléfono o email. Fotos y medidas aproximadas ayudan.">Tell us about the project by WhatsApp, phone or email. Photos and rough measurements help.</p></div>
+        <div class="step"><h3 data-en="Measure &amp; Quote" data-es="Medidas y cotización">Measure &amp; Quote</h3><p data-en="We confirm dimensions and send a written quote with materials, finishes and timeline." data-es="Confirmamos medidas y enviamos una cotización por escrito con materiales, acabados y tiempos.">We confirm dimensions and send a written quote with materials, finishes and timeline.</p></div>
+        <div class="step"><h3 data-en="Drawings" data-es="Planos">Drawings</h3><p data-en="You review and approve the drawings before anything is cut." data-es="Revisas y apruebas los planos antes de cortar cualquier pieza.">You review and approve the drawings before anything is cut.</p></div>
+        <div class="step"><h3 data-en="Fabrication" data-es="Fabricación">Fabrication</h3><p data-en="Parts are CNC and laser cut, then assembled and finished in our shop." data-es="Las piezas se cortan con CNC y láser, y luego se ensamblan y terminan en nuestro taller.">Parts are CNC and laser cut, then assembled and finished in our shop.</p></div>
+        <div class="step"><h3 data-en="Delivery &amp; Install" data-es="Entrega e instalación">Delivery &amp; Install</h3><p data-en="We deliver, install and do a final walkthrough with you." data-es="Entregamos, instalamos y hacemos una revisión final contigo.">We deliver, install and do a final walkthrough with you.</p></div>
       </div>
     </div>
   </section>
 
   <!-- INDUSTRIES -->
-  <section id="industries" style="background:var(--bg2)">
+  <section id="industries" class="alt">
     <div class="wrap">
-      <p class="eyebrow" data-en="Industries" data-es="Industrias">Industries</p>
-      <h2 data-en="Where our work performs best" data-es="Donde nuestro trabajo rinde mejor">Where our work performs best</h2>
-      <div class="cols3">
-        <div class="card"><h3 data-en="Retail &amp; Shopping" data-es="Retail y tiendas">Retail &amp; Shopping</h3><p data-en="Fixtures that sell and look premium." data-es="Fixtures que venden y se ven premium.">Fixtures that sell and look premium.</p></div>
-        <div class="card"><h3 data-en="Offices &amp; Facilities" data-es="Oficinas e instalaciones">Offices &amp; Facilities</h3><p data-en="Built-ins, storage, walls, counters." data-es="Muebles empotrados, almacenaje, paredes y mostradores.">Built-ins, storage, walls, counters.</p></div>
-        <div class="card"><h3 data-en="Residential" data-es="Residencial">Residential</h3><p data-en="Kitchens, closets, vanities, custom carpentry." data-es="Cocinas, closets, vanities y carpintería a medida.">Kitchens, closets, vanities, custom carpentry.</p></div>
+      <p class="eyebrow" data-en="Who we work with" data-es="Con quién trabajamos">Who we work with</p>
+      <h2 data-en="Homes, stores and businesses" data-es="Hogares, tiendas y negocios">Homes, stores and businesses</h2>
+      <div class="cols4">
+        <div class="card"><h3 data-en="Homeowners" data-es="Propietarios">Homeowners</h3><p data-en="Kitchen and bath remodels, closets and custom furniture." data-es="Remodelaciones de cocina y baño, closets y muebles a medida.">Kitchen and bath remodels, closets and custom furniture.</p></div>
+        <div class="card"><h3 data-en="Retail &amp; Shops" data-es="Retail y tiendas">Retail &amp; Shops</h3><p data-en="Pharmacies, beauty supply, phone and convenience stores, boutiques." data-es="Farmacias, beauty supply, tiendas de celulares, conveniencia y boutiques.">Pharmacies, beauty supply, phone and convenience stores, boutiques.</p></div>
+        <div class="card"><h3 data-en="Contractors &amp; Designers" data-es="Contratistas y diseñadores">Contractors &amp; Designers</h3><p data-en="Reliable cabinet and millwork partner for your projects." data-es="Un aliado confiable en gabinetes y carpintería para tus proyectos.">Reliable cabinet and millwork partner for your projects.</p></div>
+        <div class="card"><h3 data-en="Offices &amp; Hospitality" data-es="Oficinas y hospitalidad">Offices &amp; Hospitality</h3><p data-en="Reception desks, storage, counters and feature walls." data-es="Recepciones, almacenaje, mostradores y paredes de acento.">Reception desks, storage, counters and feature walls.</p></div>
       </div>
     </div>
   </section>
@@ -283,39 +419,96 @@
     <div class="wrap">
       <p class="eyebrow" data-en="Portfolio" data-es="Portafolio">Portfolio</p>
       <h2 data-en="Recent work" data-es="Trabajos recientes">Recent work</h2>
-      <p class="lead" data-en="Tap any photo to enlarge." data-es="Toca cualquier foto para ampliarla.">Tap any photo to enlarge.</p>
+      <p class="lead" data-en="A selection of projects built in our shop. Tap any photo to enlarge." data-es="Una selección de proyectos fabricados en nuestro taller. Toca cualquier foto para ampliarla.">A selection of projects built in our shop. Tap any photo to enlarge.</p>
       <div class="filters" id="filters">
         <button class="on" data-f="all" data-en="All" data-es="Todos">All</button>
         <button data-f="residential" data-en="Residential" data-es="Residencial">Residential</button>
         <button data-f="commercial" data-en="Commercial" data-es="Comercial">Commercial</button>
+        <span class="count" id="galleryCount"></span>
       </div>
-      <!-- Fotos en: assets/img/catalog/residential/01.jpg ...  y  assets/img/catalog/commercial/01.jpg ... -->
+      <!--
+        FOTOS: súbelas numeradas en estas carpetas, SIN límite de cantidad:
+          assets/img/catalog/residential/01.jpg, 02.jpg, 03.jpg ... 150.jpg
+          assets/img/catalog/commercial/01.jpg, 02.jpg ...
+        Acepta .jpg .jpeg .png .webp (mayúsculas o minúsculas) y números con o sin cero (1.jpg o 01.jpg).
+        Puede haber huecos pequeños en la numeración; se detiene al encontrar 5 números seguidos sin foto.
+      -->
+      <p class="loading" id="galleryLoading" data-en="Loading photos…" data-es="Cargando fotos…">Loading photos…</p>
       <div class="gallery" id="gallery"></div>
+      <div style="text-align:center"><button class="btn btn-ghost loadmore" id="loadMore" data-en="Load more photos" data-es="Ver más fotos">Load more photos</button></div>
       <p class="empty" id="galleryEmpty" data-en="Photos coming soon." data-es="Fotos próximamente.">Photos coming soon.</p>
     </div>
   </section>
 
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <p class="eyebrow" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</p>
+      <h2 data-en="Common questions" data-es="Preguntas comunes">Common questions</h2>
+      <div class="faq">
+        <details><summary data-en="How do I get a quote?" data-es="¿Cómo pido una cotización?">How do I get a quote?</summary><p data-en="Send us a WhatsApp or use the form below with a short description, approximate measurements and any photos or drawings. If needed, we'll schedule a visit to measure." data-es="Escríbenos por WhatsApp o usa el formulario con una breve descripción, medidas aproximadas y fotos o planos. Si hace falta, coordinamos una visita para medir.">Send us a WhatsApp or use the form below with a short description, approximate measurements and any photos or drawings. If needed, we'll schedule a visit to measure.</p></details>
+        <details><summary data-en="How long does a project take?" data-es="¿Cuánto tarda un proyecto?">How long does a project take?</summary><p data-en="It depends on size, materials and finishes. Every quote includes an estimated timeline, and we keep you updated from drawings to installation." data-es="Depende del tamaño, los materiales y los acabados. Cada cotización incluye un tiempo estimado y te mantenemos informado desde los planos hasta la instalación.">It depends on size, materials and finishes. Every quote includes an estimated timeline, and we keep you updated from drawings to installation.</p></details>
+        <details><summary data-en="Do you install?" data-es="¿Ustedes instalan?">Do you install?</summary><p data-en="Yes. Our team installs throughout Miami-Dade, Broward and Palm Beach. For retail fixtures outside the area, we can ship ready to assemble." data-es="Sí. Nuestro equipo instala en Miami-Dade, Broward y Palm Beach. Para fixtures retail fuera del área, podemos enviarlos listos para armar.">Yes. Our team installs throughout Miami-Dade, Broward and Palm Beach. For retail fixtures outside the area, we can ship ready to assemble.</p></details>
+        <details><summary data-en="Can you build displays for multiple store locations?" data-es="¿Pueden fabricar exhibidores para varias sucursales?">Can you build displays for multiple store locations?</summary><p data-en="Yes. Because our parts are CNC cut from digital files, we can repeat the same design consistently for one store or many." data-es="Sí. Como cortamos las piezas con CNC desde archivos digitales, podemos repetir el mismo diseño con consistencia para una tienda o para muchas.">Yes. Because our parts are CNC cut from digital files, we can repeat the same design consistently for one store or many.</p></details>
+        <details><summary data-en="Can I bring my own design or a photo I like?" data-es="¿Puedo traer mi propio diseño o una foto que me guste?">Can I bring my own design or a photo I like?</summary><p data-en="Absolutely. We work from sketches, CAD files, Pinterest photos or a piece you've seen somewhere, and adapt it to your space." data-es="Claro. Trabajamos con bocetos, archivos CAD, fotos de Pinterest o un mueble que hayas visto, y lo adaptamos a tu espacio.">Absolutely. We work from sketches, CAD files, Pinterest photos or a piece you've seen somewhere, and adapt it to your space.</p></details>
+        <details><summary data-en="Do you speak Spanish?" data-es="¿Hablan inglés?">Do you speak Spanish?</summary><p data-en="Sí. We serve clients in English and Spanish." data-es="Yes. Atendemos clientes en español e inglés.">Sí. We serve clients in English and Spanish.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding:64px 0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 style="margin:0" data-en="Have a project in mind?" data-es="¿Tienes un proyecto en mente?">Have a project in mind?</h2>
+          <p data-en="Send us photos and measurements on WhatsApp — we'll reply with ideas and a clear quote." data-es="Envíanos fotos y medidas por WhatsApp — te respondemos con ideas y una cotización clara.">Send us photos and measurements on WhatsApp — we'll reply with ideas and a clear quote.</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="https://wa.me/17863302668" target="_blank" rel="noopener" data-en="Chat on WhatsApp" data-es="Escribir por WhatsApp">Chat on WhatsApp</a>
+          <a class="btn btn-ghost" href="tel:+17863302668" data-en="Call now" data-es="Llamar ahora">Call now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- CONTACT -->
-  <section id="contact" style="background:var(--bg2)">
+  <section id="contact" class="alt">
     <div class="wrap">
       <p class="eyebrow" data-en="Contact us today" data-es="Contáctanos hoy">Contact us today</p>
       <h2 data-en="Send details and we’ll get back fast" data-es="Envía los detalles y te respondemos rápido">Send details and we’ll get back fast</h2>
       <div class="contact-grid">
         <div>
           <ul class="info-list">
-            <li><b data-en="Phone" data-es="Teléfono">Phone</b><a href="tel:+17863302668">+1 786-330-2668</a></li>
+            <li><b data-en="Phone / WhatsApp" data-es="Teléfono / WhatsApp">Phone / WhatsApp</b><a href="tel:+17863302668">+1 786-330-2668</a></li>
             <li><b>Email</b><a href="mailto:vicentandgabinet@gmail.com">vicentandgabinet@gmail.com</a></li>
-            <li><b data-en="Address" data-es="Dirección">Address</b><a href="https://www.google.com/maps/dir/?api=1&destination=924%20W%2022%20St%2C%20Hialeah%2C%20FL%2033010" target="_blank" rel="noopener">924 W 22 St, Hialeah, FL 33010</a></li>
+            <li><b data-en="Shop" data-es="Taller">Shop</b><a href="https://www.google.com/maps/dir/?api=1&destination=924%20W%2022%20St%2C%20Hialeah%2C%20FL%2033010" target="_blank" rel="noopener">924 W 22 St, Hialeah, FL 33010</a></li>
+            <li><b data-en="Service area" data-es="Área de servicio">Service area</b><span data-en="Miami-Dade · Broward · Palm Beach" data-es="Miami-Dade · Broward · Palm Beach">Miami-Dade · Broward · Palm Beach</span></li>
           </ul>
           <iframe class="map" loading="lazy" title="Map" src="https://www.google.com/maps?q=924+W+22+St,+Hialeah,+FL+33010&output=embed"></iframe>
         </div>
         <form id="quoteForm">
-          <input id="f_name" placeholder="Name" data-en-ph="Name" data-es-ph="Nombre" required>
-          <input id="f_phone" placeholder="Phone" data-en-ph="Phone" data-es-ph="Teléfono">
+          <div class="frow">
+            <input id="f_name" placeholder="Name" data-en-ph="Name" data-es-ph="Nombre" required>
+            <input id="f_phone" placeholder="Phone" data-en-ph="Phone" data-es-ph="Teléfono">
+          </div>
           <input id="f_email" type="email" placeholder="Email" data-en-ph="Email" data-es-ph="Email">
-          <textarea id="f_msg" placeholder="Message" data-en-ph="Message" data-es-ph="Mensaje" required></textarea>
+          <div class="frow">
+            <select id="f_type">
+              <option value="" data-en="Project type" data-es="Tipo de proyecto">Project type</option>
+              <option data-en="Kitchen cabinets" data-es="Gabinetes de cocina">Kitchen cabinets</option>
+              <option data-en="Bathroom vanity" data-es="Vanity de baño">Bathroom vanity</option>
+              <option data-en="Closet / built-in" data-es="Closet / empotrado">Closet / built-in</option>
+              <option data-en="Retail gondolas / shelving" data-es="Góndolas / estanterías">Retail gondolas / shelving</option>
+              <option data-en="Acrylic displays" data-es="Exhibidores en acrílico">Acrylic displays</option>
+              <option data-en="Counter / reception desk" data-es="Mostrador / recepción">Counter / reception desk</option>
+              <option data-en="Other" data-es="Otro">Other</option>
+            </select>
+            <input id="f_city" placeholder="City" data-en-ph="City" data-es-ph="Ciudad">
+          </div>
+          <textarea id="f_msg" placeholder="Tell us about your project: measurements, materials, timeline…" data-en-ph="Tell us about your project: measurements, materials, timeline…" data-es-ph="Cuéntanos de tu proyecto: medidas, materiales, fecha…" required></textarea>
           <button class="btn btn-primary" type="submit" data-en="Send via WhatsApp" data-es="Enviar por WhatsApp">Send via WhatsApp</button>
-          <p class="note" data-en="Fast response via WhatsApp. This opens WhatsApp with your message ready to send." data-es="Respuesta rápida por WhatsApp. Se abre WhatsApp con tu mensaje listo para enviar.">Fast response via WhatsApp. This opens WhatsApp with your message ready to send.</p>
+          <p class="note" data-en="This opens WhatsApp with your message ready to send. You can attach photos there." data-es="Se abre WhatsApp con tu mensaje listo para enviar. Ahí puedes adjuntar fotos.">This opens WhatsApp with your message ready to send. You can attach photos there.</p>
         </form>
       </div>
     </div>
@@ -323,71 +516,164 @@
 </main>
 
 <footer>
-  <div class="wrap foot">
-    <span>© <span id="yr"></span> Vicent &amp; Gabinet INC • 924 W 22 St, Hialeah, FL 33010</span>
-    <span><a href="tel:+17863302668">+1 786-330-2668</a> • <a href="mailto:vicentandgabinet@gmail.com">vicentandgabinet@gmail.com</a></span>
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <h4>Vicent &amp; Gabinet INC</h4>
+        <p data-en="Custom cabinets, retail displays and CNC/laser fabrication. Built in Hialeah, Florida." data-es="Gabinetes a medida, exhibidores retail y fabricación CNC/láser. Hecho en Hialeah, Florida.">Custom cabinets, retail displays and CNC/laser fabrication. Built in Hialeah, Florida.</p>
+      </div>
+      <div>
+        <h4 data-en="Residential" data-es="Residencial">Residential</h4>
+        <ul>
+          <li><a href="#products" data-en="Kitchens" data-es="Cocinas">Kitchens</a></li>
+          <li><a href="#products" data-en="Vanities" data-es="Vanities">Vanities</a></li>
+          <li><a href="#products" data-en="Closets" data-es="Closets">Closets</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-en="Commercial" data-es="Comercial">Commercial</h4>
+        <ul>
+          <li><a href="#products" data-en="Gondolas" data-es="Góndolas">Gondolas</a></li>
+          <li><a href="#products" data-en="Acrylic displays" data-es="Exhibidores acrílicos">Acrylic displays</a></li>
+          <li><a href="#products" data-en="Counters" data-es="Mostradores">Counters</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-en="Contact" data-es="Contacto">Contact</h4>
+        <ul>
+          <li><a href="tel:+17863302668">+1 786-330-2668</a></li>
+          <li><a href="mailto:vicentandgabinet@gmail.com">vicentandgabinet@gmail.com</a></li>
+          <li>924 W 22 St, Hialeah, FL 33010</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© <span id="yr"></span> Vicent &amp; Gabinet INC</span>
+      <span data-en="Serving Miami-Dade, Broward &amp; Palm Beach" data-es="Sirviendo Miami-Dade, Broward y Palm Beach">Serving Miami-Dade, Broward &amp; Palm Beach</span>
+    </div>
   </div>
 </footer>
 
 <a class="wa" href="https://wa.me/17863302668" target="_blank" rel="noopener">WhatsApp</a>
 
-<div class="lightbox" id="lb"><button class="x" aria-label="Close">×</button><img alt=""></div>
+<div class="lightbox" id="lb">
+  <button class="x" aria-label="Close">×</button>
+  <button class="prev" aria-label="Previous">‹</button>
+  <img alt="">
+  <button class="next" aria-label="Next">›</button>
+  <div class="ctr" id="lbCtr"></div>
+</div>
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
 
-  // Galería dividida en Residencial y Comercial
-  // Carpetas: assets/img/catalog/residential/01.jpg ...  y  assets/img/catalog/commercial/01.jpg ...
-  // Cambia aquí cuántas fotos tienes en cada carpeta (si pones de más, las que no existan se ocultan solas).
-  const COUNT = { residential: 12, commercial: 12 };
+  /* ============ GALERÍA SIN LÍMITE ============
+     Busca las fotos numeradas una tras otra hasta que encuentra
+     MAX_MISS números seguidos sin foto. Ya no hay que cambiar ningún número. */
+  const CATS = ['residential', 'commercial'];
+  const EXTS = ['jpg', 'jpeg', 'png', 'webp', 'JPG', 'JPEG', 'PNG', 'WEBP'];
+  const MAX_MISS = 5;      // huecos permitidos en la numeración
+  const MAX_PHOTOS = 999;  // tope de seguridad por carpeta
+  const BATCH = 8;         // cuántas busca a la vez
+  const PAGE = 16;         // fotos visibles antes de "Ver más"
+
   const gal = document.getElementById('gallery');
   const emptyMsg = document.getElementById('galleryEmpty');
-  let current = 'all';
+  const loadingMsg = document.getElementById('galleryLoading');
+  const countEl = document.getElementById('galleryCount');
+  const moreBtn = document.getElementById('loadMore');
+  const photos = { residential: [], commercial: [] };
+  let current = 'all', shown = PAGE, lbList = [], lbIdx = 0, scanning = true, lang = 'en';
 
-  function refreshEmpty(){
-    const visible = [...gal.children].filter(el => current === 'all' || el.dataset.cat === current).length;
-    emptyMsg.style.display = visible ? 'none' : 'block';
-  }
-  function applyFilter(f){
-    current = f;
-    [...gal.children].forEach(el => { el.style.display = (f === 'all' || el.dataset.cat === f) ? '' : 'none'; });
-    document.querySelectorAll('#filters button').forEach(b => b.classList.toggle('on', b.dataset.f === f));
-    refreshEmpty();
+  const tryLoad = url => new Promise(r => { const im = new Image(); im.onload = () => r(true); im.onerror = () => r(false); im.src = url; });
+
+  async function findPhoto(cat, i) {
+    const names = [String(i).padStart(2, '0')];
+    if (i < 10) names.push(String(i));
+    if (i < 100) names.push(String(i).padStart(3, '0'));
+    for (const n of names) for (const e of EXTS) {
+      const url = 'assets/img/catalog/' + cat + '/' + n + '.' + e;
+      if (await tryLoad(url)) return url;
+    }
+    return null;
   }
 
-  Object.keys(COUNT).forEach(cat => {
-    for (let i = 1; i <= COUNT[cat]; i++) {
-      const n = String(i).padStart(2, '0');
+  async function scan(cat) {
+    let i = 1, miss = 0;
+    while (miss < MAX_MISS && i <= MAX_PHOTOS) {
+      const nums = Array.from({ length: BATCH }, (_, k) => i + k);
+      const found = await Promise.all(nums.map(n => findPhoto(cat, n)));
+      for (const url of found) {
+        if (url) { miss = 0; photos[cat].push(url); }
+        else if (++miss >= MAX_MISS) break;
+      }
+      i += BATCH;
+      render();
+    }
+  }
+
+  function list() {
+    return current === 'all' ? [...photos.residential, ...photos.commercial] : photos[current];
+  }
+
+  function render() {
+    const all = list();
+    const vis = all.slice(0, shown);
+    gal.innerHTML = '';
+    vis.forEach((src, idx) => {
       const b = document.createElement('button');
-      b.dataset.cat = cat;
       const img = document.createElement('img');
       img.loading = 'lazy';
-      img.alt = (cat === 'residential' ? 'Residential ' : 'Commercial ') + n;
-      img.src = 'assets/img/catalog/' + cat + '/' + n + '.jpg';
-      img.onerror = () => { b.remove(); refreshEmpty(); };
+      img.src = src;
+      img.alt = (src.includes('/residential/') ? 'Residential project' : 'Commercial project') + ' – Vicent & Gabinet';
       b.appendChild(img);
-      b.onclick = () => openLb(img.currentSrc || img.src);
+      b.onclick = () => openLb(all, idx);
       gal.appendChild(b);
-    }
-  });
-  document.querySelectorAll('#filters button').forEach(b => b.onclick = () => applyFilter(b.dataset.f));
-  applyFilter('all');
-  const lb = document.getElementById('lb');
-  function openLb(src){ lb.querySelector('img').src = src; lb.classList.add('on'); }
-  lb.onclick = () => lb.classList.remove('on');
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+    });
+    countEl.textContent = all.length ? all.length + (lang === 'es' ? ' fotos' : ' photos') : '';
+    moreBtn.style.display = all.length > shown ? 'inline-block' : 'none';
+    emptyMsg.style.display = (!all.length && !scanning) ? 'block' : 'none';
+  }
 
-  // Enlaces Residencial / Comercial: filtran el portafolio
+  function applyFilter(f) {
+    current = f; shown = PAGE;
+    document.querySelectorAll('#filters button').forEach(b => b.classList.toggle('on', b.dataset.f === f));
+    render();
+  }
+
+  moreBtn.onclick = () => { shown += PAGE; render(); };
+  document.querySelectorAll('#filters button').forEach(b => b.onclick = () => applyFilter(b.dataset.f));
   document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => applyFilter(a.dataset.go)));
 
-  // Portada de cada tarjeta = primera foto de su carpeta (si existe)
-  document.querySelectorAll('.world[data-cover]').forEach(w => {
-    const im = new Image();
-    im.onload = () => { w.querySelector('.cover').style.backgroundImage = 'url(' + im.src + ')'; };
-    im.src = w.dataset.cover;
+  Promise.all(CATS.map(scan)).then(() => {
+    scanning = false; loadingMsg.style.display = 'none'; render();
+    // Portada de cada tarjeta Residencial/Comercial = su primera foto
+    document.querySelectorAll('.world[data-cover]').forEach(w => {
+      const first = photos[w.dataset.cover][0];
+      if (first) w.querySelector('.cover').style.backgroundImage = 'url(' + first + ')';
+    });
   });
 
-  // Foto de portada (assets/img/hero.jpg): si existe, se usa como fondo del hero
+  // Lightbox con anterior / siguiente
+  const lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCtr = document.getElementById('lbCtr');
+  function showLb() { lbImg.src = lbList[lbIdx]; lbCtr.textContent = (lbIdx + 1) + ' / ' + lbList.length; }
+  function openLb(arr, i) { lbList = arr; lbIdx = i; showLb(); lb.classList.add('on'); }
+  function step(d) { lbIdx = (lbIdx + d + lbList.length) % lbList.length; showLb(); }
+  lb.querySelector('.prev').onclick = e => { e.stopPropagation(); step(-1); };
+  lb.querySelector('.next').onclick = e => { e.stopPropagation(); step(1); };
+  lbImg.onclick = e => e.stopPropagation();
+  lb.onclick = () => lb.classList.remove('on');
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') lb.classList.remove('on');
+    if (e.key === 'ArrowLeft') step(-1);
+    if (e.key === 'ArrowRight') step(1);
+  });
+  let tx = 0;
+  lb.addEventListener('touchstart', e => tx = e.touches[0].clientX, { passive: true });
+  lb.addEventListener('touchend', e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) step(d < 0 ? 1 : -1); });
+
+  // Foto de portada (assets/img/hero.jpg)
   const heroPhoto = new Image();
   heroPhoto.onload = () => document.querySelector('.hero').classList.add('has-photo');
   heroPhoto.src = 'assets/img/hero.jpg';
@@ -395,34 +681,41 @@
   // Menú móvil
   const menu = document.getElementById('menu');
   document.getElementById('burger').onclick = () => menu.classList.toggle('open');
-  menu.querySelectorAll('a').forEach(a => a.onclick = () => menu.classList.remove('open'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
 
   // Idioma EN / ES
-  let lang = 'en';
   const btn = document.getElementById('langBtn');
-  function setLang(l){
+  function setLang(l) {
     lang = l;
     document.documentElement.lang = l;
     document.querySelectorAll('[data-en]').forEach(el => { el.innerHTML = el.dataset[l]; });
     document.querySelectorAll('[data-en-ph]').forEach(el => { el.placeholder = el.dataset[l + 'Ph']; });
     btn.textContent = l === 'en' ? 'ES' : 'EN';
-    try { localStorage.setItem('lang', l); } catch(e){}
+    try { localStorage.setItem('lang', l); } catch (e) {}
+    render();
   }
   btn.onclick = () => setLang(lang === 'en' ? 'es' : 'en');
-  try { if (localStorage.getItem('lang') === 'es') setLang('es'); } catch(e){}
+  try { if (localStorage.getItem('lang') === 'es') setLang('es'); } catch (e) {}
 
   // Formulario -> WhatsApp
   document.getElementById('quoteForm').onsubmit = e => {
     e.preventDefault();
-    const t = 'Hi Vicent & Gabinet! Quote request%0A'
-      + 'Name: ' + encodeURIComponent(f_name.value) + '%0A'
-      + 'Phone: ' + encodeURIComponent(f_phone.value) + '%0A'
-      + 'Email: ' + encodeURIComponent(f_email.value) + '%0A'
-      + 'Message: ' + encodeURIComponent(f_msg.value);
-    window.open('https://wa.me/17863302668?text=' + t, '_blank');
+    const v = id => document.getElementById(id).value.trim();
+    const type = document.getElementById('f_type');
+    const lines = [
+      'Hi Vicent & Gabinet! Quote request',
+      'Name: ' + v('f_name'),
+      'Phone: ' + v('f_phone'),
+      'Email: ' + v('f_email'),
+      'Project: ' + (type.value ? type.options[type.selectedIndex].text : ''),
+      'City: ' + v('f_city'),
+      'Message: ' + v('f_msg')
+    ];
+    window.open('https://wa.me/17863302668?text=' + encodeURIComponent(lines.join('\n')), '_blank');
   };
 </script>
 </body>
 </html>
+
 
 
