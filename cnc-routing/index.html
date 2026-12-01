@@ -21,7 +21,12 @@
     a { color: #a80000; text-underline-offset: .2em; }
     .button { display: inline-block; padding: .65em 1.1em; border-radius: .55rem; background: #a80000; color: white; font-weight: 650; }
     img { width: 100%; height: auto; display: block; border-radius: .75rem; }
-  </style>
+
+  .project-photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.25rem;margin-top:1.25rem}
+  .project-photo-grid figure{margin:0}
+  .project-photo-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#f4f4f5;border-radius:.65rem}
+  .project-photo-grid figcaption{margin:.45rem 0 0;font-size:.9rem}
+</style>
 </head>
 <body>
   <header><div class="wrap"><a href="/">Vicent &amp; Gabinet Inc.</a><a href="/retail-displays/">Retail displays &amp; store fixtures</a></div></header>
@@ -51,6 +56,12 @@
     <section><div class="wrap"><h2>CNC routing in our shop</h2><div class="grid">
       <figure style="margin:0"><video controls playsinline preload="none" poster="/assets/img/projects/cnc-router-in-operation-poster.webp" aria-label="The CNC router machining a wood panel" style="display:block;width:100%;max-width:32rem;max-height:28rem;background:#161616;border-radius:.75rem"><source src="/assets/video/cnc-router-in-operation.mp4" type="video/mp4"><a href="/assets/video/cnc-router-in-operation.mp4">Download the shop video</a></video><figcaption>The CNC router machining a wood panel</figcaption></figure>
     </div></div></section>
+<section><div class="wrap"><h2>Fabrication details and finished components</h2>
+<div class="project-photo-grid">
+<figure><img src="/assets/img/projects/paneled-counter-workshop.webp" width="1024" height="768" alt="Paint-grade paneled counter in the workshop" loading="lazy" decoding="async"><figcaption>Paint-grade paneled counter in the workshop</figcaption></figure>
+<figure><img src="/assets/img/projects/dimensional-lettering-workbench.webp" width="900" height="1200" alt="Dimensional lettering being assembled at the workbench" loading="lazy" decoding="async"><figcaption>Dimensional lettering being assembled at the workbench</figcaption></figure>
+</div>
+</div></section>
   </main>
   <footer><div class="wrap">Vicent &amp; Gabinet Inc. · 924 W 22nd St, Hialeah, FL 33010</div></footer>
 </body>

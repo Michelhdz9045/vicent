@@ -214,6 +214,11 @@
     .topbar .wrap{justify-content:center}
     .steps,.cols4,.trust .wrap,.fcols,.frow{grid-template-columns:1fr}
   }
+
+  .project-photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.25rem;margin-top:1.25rem}
+  .project-photo-grid figure{margin:0}
+  .project-photo-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#f4f4f5;border-radius:.65rem}
+  .project-photo-grid figcaption{margin:.45rem 0 0;font-size:.9rem}
 </style>
 </head>
 <body>
@@ -310,6 +315,19 @@
           <span class="more" data-en="See commercial work →" data-es="Ver trabajos comerciales →">See commercial work →</span>
         </a>
       </div>
+<div id="residential-projects" style="margin-top:2.5rem">
+<h2 data-en="Residential projects" data-es="Proyectos residenciales">Residential projects</h2>
+<div class="project-photo-grid">
+<figure><img src="/assets/img/projects/wood-grain-l-shaped-kitchen.webp" width="1024" height="768" alt="L-shaped kitchen with light wood-grain cabinets" loading="lazy" decoding="async"><figcaption data-en="L-shaped kitchen with light wood-grain cabinets" data-es="Cocina en L con gabinetes en acabado de madera clara">L-shaped kitchen with light wood-grain cabinets</figcaption></figure>
+<figure><img src="/assets/img/projects/wood-and-white-kitchen.webp" width="1200" height="800" alt="Wood-grain upper cabinets and white base cabinets" loading="lazy" decoding="async"><figcaption data-en="Wood-grain upper cabinets and white base cabinets" data-es="Gabinetes superiores en acabado madera y gabinetes inferiores blancos">Wood-grain upper cabinets and white base cabinets</figcaption></figure>
+<figure><img src="/assets/img/catalog/residential/02.jpg" width="1536" height="1024" alt="White kitchen cabinets beside the dining area" loading="lazy" decoding="async"><figcaption data-en="White kitchen cabinets beside the dining area" data-es="Gabinetes blancos de cocina junto al comedor">White kitchen cabinets beside the dining area</figcaption></figure>
+<figure><img src="/assets/img/catalog/residential/04.jpg" width="1536" height="1024" alt="Red and white kitchen cabinetry with an island" loading="lazy" decoding="async"><figcaption data-en="Red and white kitchen cabinetry with an island" data-es="Cocina roja y blanca con isla">Red and white kitchen cabinetry with an island</figcaption></figure>
+<figure><img src="/assets/img/projects/blue-and-white-kitchen.webp" width="1024" height="768" alt="Blue and white kitchen cabinetry with a stainless steel hood" loading="lazy" decoding="async"><figcaption data-en="Blue and white kitchen cabinetry with a stainless steel hood" data-es="Gabinetes de cocina en azul y blanco con campana de acero inoxidable">Blue and white kitchen cabinetry with a stainless steel hood</figcaption></figure>
+<figure><img src="/assets/img/projects/blue-bathroom-vanity.webp" width="1200" height="900" alt="Blue bathroom vanity with a white countertop" loading="lazy" decoding="async"><figcaption data-en="Blue bathroom vanity with a white countertop" data-es="Gabinete de baño azul con cubierta blanca">Blue bathroom vanity with a white countertop</figcaption></figure>
+<figure><img src="/assets/img/projects/white-bathroom-vanity.webp" width="1200" height="900" alt="White vanity with drawers and open storage" loading="lazy" decoding="async"><figcaption data-en="White vanity with drawers and open storage" data-es="Gabinete blanco de baño con gavetas y almacenamiento abierto">White vanity with drawers and open storage</figcaption></figure>
+<figure><img src="/assets/img/projects/closet-corner-storage.webp" width="675" height="1200" alt="Corner closet with open shelves and hanging space" loading="lazy" decoding="async"><figcaption data-en="Corner closet with open shelves and hanging space" data-es="Clóset de esquina con estantes y espacio para colgar">Corner closet with open shelves and hanging space</figcaption></figure>
+</div>
+</div>
     </div>
   </section>
 
@@ -599,7 +617,9 @@
   const loadingMsg = document.getElementById('galleryLoading');
   const countEl = document.getElementById('galleryCount');
   const moreBtn = document.getElementById('loadMore');
-  const photos = { residential: [], commercial: [] };
+  const featuredResidential = [...document.querySelectorAll('#residential-projects img')];
+  const featuredAlt = new Map(featuredResidential.map(img => [img.getAttribute('src').slice(1), img.alt]));
+  const photos = { residential: [...featuredAlt.keys()], commercial: [] };
   let current = 'all', shown = PAGE, lbList = [], lbIdx = 0, scanning = true, lang = 'en';
 
   const tryLoad = url => new Promise(r => { const im = new Image(); im.onload = () => r(true); im.onerror = () => r(false); im.src = url; });
@@ -621,7 +641,7 @@
       const nums = Array.from({ length: BATCH }, (_, k) => i + k);
       const found = await Promise.all(nums.map(n => findPhoto(cat, n)));
       for (const url of found) {
-        if (url) { miss = 0; photos[cat].push(url); }
+        if (url) { miss = 0; if (!photos[cat].includes(url)) photos[cat].push(url); }
         else if (++miss >= MAX_MISS) break;
       }
       i += BATCH;
@@ -642,7 +662,7 @@
       const img = document.createElement('img');
       img.loading = 'lazy';
       img.src = src;
-      img.alt = (src.includes('/residential/') ? 'Residential project' : 'Commercial project') + ' – Vicent & Gabinet';
+      img.alt = featuredAlt.get(src) ?? ((src.includes('/residential/') ? 'Residential project' : 'Commercial project') + ' – Vicent & Gabinet');
       b.appendChild(img);
       b.onclick = () => openLb(all, idx);
       gal.appendChild(b);

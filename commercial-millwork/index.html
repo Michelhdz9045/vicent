@@ -21,7 +21,12 @@
     a { color: #a80000; text-underline-offset: .2em; }
     .button { display: inline-block; padding: .65em 1.1em; border-radius: .55rem; background: #a80000; color: white; font-weight: 650; }
     img { width: 100%; height: auto; display: block; border-radius: .75rem; }
-  </style>
+
+  .project-photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.25rem;margin-top:1.25rem}
+  .project-photo-grid figure{margin:0}
+  .project-photo-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#f4f4f5;border-radius:.65rem}
+  .project-photo-grid figcaption{margin:.45rem 0 0;font-size:.9rem}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -70,6 +75,13 @@
         <figure style="margin:0"><img src="/assets/img/projects/commercial-counter-cabinetry.webp" width="1050" height="788" alt="Two gray counters with open storage during fabrication" loading="lazy" decoding="async"><figcaption>Two gray counters with open storage during fabrication</figcaption></figure>
       </div>
     </div></section>
+<section><div class="wrap"><h2>Millwork in the shop and on site</h2>
+<div class="project-photo-grid">
+<figure><img src="/assets/img/projects/arched-commercial-wall-units.webp" width="1024" height="768" alt="Arched commercial wall units during installation" loading="lazy" decoding="async"><figcaption>Arched commercial wall units during installation</figcaption></figure>
+<figure><img src="/assets/img/projects/paneled-counter-workshop.webp" width="1024" height="768" alt="Paint-grade paneled counter in the workshop" loading="lazy" decoding="async"><figcaption>Paint-grade paneled counter in the workshop</figcaption></figure>
+<figure><img src="/assets/img/projects/installed-lit-retail-wall.webp" width="1024" height="576" alt="Retail wall displays with illuminated shelving" loading="lazy" decoding="async"><figcaption>Retail wall displays with illuminated shelving</figcaption></figure>
+</div>
+</div></section>
   </main>
   <footer><div class="wrap">Vicent &amp; Gabinet Inc. · 924 W 22nd St, Hialeah, FL 33010</div></footer>
 </body>

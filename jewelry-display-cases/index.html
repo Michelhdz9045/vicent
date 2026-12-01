@@ -21,7 +21,12 @@
     a { color: #a80000; text-underline-offset: .2em; }
     .button { display: inline-block; padding: .65em 1.1em; border-radius: .55rem; background: #a80000; color: white; font-weight: 650; }
     img { width: 100%; height: auto; display: block; border-radius: .75rem; }
-  </style>
+
+  .project-photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.25rem;margin-top:1.25rem}
+  .project-photo-grid figure{margin:0}
+  .project-photo-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#f4f4f5;border-radius:.65rem}
+  .project-photo-grid figcaption{margin:.45rem 0 0;font-size:.9rem}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -65,6 +70,12 @@
     <section><div class="wrap"><h2>Illuminated watch display example</h2><div class="grid">
       <figure style="margin:0"><img src="/assets/img/projects/illuminated-watch-display.webp" width="713" height="950" loading="lazy" decoding="async" alt="Countertop watch display with backlighting and individual stands"><figcaption>Countertop watch display with backlighting and individual stands</figcaption></figure>
     </div></div></section>
+<section><div class="wrap"><h2>Glass showcases and illuminated displays</h2>
+<div class="project-photo-grid">
+<figure><img src="/assets/img/projects/illuminated-glass-display-counter.webp" width="788" height="1050" alt="Glass showcase and wall displays with integrated lighting" loading="lazy" decoding="async"><figcaption>Glass showcase and wall displays with integrated lighting</figcaption></figure>
+<figure><img src="/assets/img/projects/illuminated-counter-shelving.webp" width="1200" height="800" alt="Display counter with illuminated shelves and a clear upper panel" loading="lazy" decoding="async"><figcaption>Display counter with illuminated shelves and a clear upper panel</figcaption></figure>
+</div>
+</div></section>
   </main>
   <footer><div class="wrap">Vicent &amp; Gabinet Inc. · 924 W 22nd St, Hialeah, FL 33010</div></footer>
 </body>

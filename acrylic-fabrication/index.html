@@ -21,7 +21,12 @@
     a { color: #a80000; text-underline-offset: .2em; }
     .button { display: inline-block; padding: .65em 1.1em; border-radius: .55rem; background: #a80000; color: white; font-weight: 650; }
     img { width: 100%; height: auto; display: block; border-radius: .75rem; }
-  </style>
+
+  .project-photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.25rem;margin-top:1.25rem}
+  .project-photo-grid figure{margin:0}
+  .project-photo-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#f4f4f5;border-radius:.65rem}
+  .project-photo-grid figcaption{margin:.45rem 0 0;font-size:.9rem}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -61,6 +66,13 @@
 <li><a href="/cnc-routing/">CNC Routing Services in Hialeah</a></li>
 <li><a href="/laser-cutting/">Acrylic Laser Cutting &amp; Engraving in Hialeah</a></li></ul>
     </div></section>
+<section><div class="wrap"><h2>Acrylic holders and display components</h2>
+<div class="project-photo-grid">
+<figure><img src="/assets/img/projects/clear-bowl-holder.webp" width="900" height="1200" alt="Clear angled holder with stainless steel bowls" loading="lazy" decoding="async"><figcaption>Clear angled holder with stainless steel bowls</figcaption></figure>
+<figure><img src="/assets/img/projects/bottle-presentation-display.webp" width="1200" height="900" alt="Bottle presentation display with individual product positions" loading="lazy" decoding="async"><figcaption>Bottle presentation display with individual product positions</figcaption></figure>
+<figure><img src="/assets/img/projects/illuminated-counter-shelving.webp" width="1200" height="800" alt="Display counter with illuminated shelves and a clear upper panel" loading="lazy" decoding="async"><figcaption>Display counter with illuminated shelves and a clear upper panel</figcaption></figure>
+</div>
+</div></section>
   </main>
   <footer><div class="wrap">Vicent &amp; Gabinet Inc. · 924 W 22nd St, Hialeah, FL 33010</div></footer>
 </body>
