@@ -541,6 +541,15 @@
             </select>
             <input id="f_city" placeholder="City" data-en-ph="City" data-es-ph="Ciudad">
           </div>
+          <label for="f_source" data-en="How did you find us? (optional)" data-es="¿Cómo nos encontraste? (opcional)">How did you find us? (optional)</label>
+          <select id="f_source" name="source">
+            <option value="" data-en="Select an option" data-es="Selecciona una opción">Select an option</option>
+            <option value="chatgpt" data-en="ChatGPT" data-es="ChatGPT">ChatGPT</option>
+            <option value="google" data-en="Google Search or Maps" data-es="Búsqueda de Google o Maps">Google Search or Maps</option>
+            <option value="social" data-en="Instagram or Facebook" data-es="Instagram o Facebook">Instagram or Facebook</option>
+            <option value="referral" data-en="Recommendation from someone" data-es="Recomendación de alguien">Recommendation from someone</option>
+            <option value="other" data-en="Other" data-es="Otro">Other</option>
+          </select>
           <textarea id="f_msg" placeholder="Tell us about your project: measurements, materials, timeline…" data-en-ph="Tell us about your project: measurements, materials, timeline…" data-es-ph="Cuéntanos de tu proyecto: medidas, materiales, fecha…" required></textarea>
           <button class="btn btn-primary" type="submit" data-en="Send via WhatsApp" data-es="Enviar por WhatsApp">Send via WhatsApp</button>
           <p class="note" data-en="This opens WhatsApp with your message ready to send. You can attach photos there." data-es="Se abre WhatsApp con tu mensaje listo para enviar. Ahí puedes adjuntar fotos.">This opens WhatsApp with your message ready to send. You can attach photos there.</p>
@@ -745,9 +754,13 @@
       'Phone: ' + v('f_phone'),
       'Email: ' + v('f_email'),
       'Project: ' + (type.value ? type.options[type.selectedIndex].text : ''),
-      'City: ' + v('f_city'),
-      'Message: ' + v('f_msg')
+      'City: ' + v('f_city')
     ];
+    const source = document.getElementById('f_source');
+    if (source.value) {
+      lines.push((lang === 'es' ? 'Cómo nos encontró: ' : 'How you found us: ') + source.options[source.selectedIndex].text);
+    }
+    lines.push('Message: ' + v('f_msg'));
     window.open('https://wa.me/17863302668?text=' + encodeURIComponent(lines.join('\n')), '_blank');
   };
 </script>
