@@ -660,13 +660,11 @@
       ["assets/img/catalog/commercial/orange-upholstered-banquette.webp","Curved orange banquette with channel upholstery","Banco curvo naranja con tapizado acanalado"],
       ["assets/img/catalog/commercial/white-pedestal-and-display.webp","White display pedestal and matching open shelving unit","Pedestal blanco y estante abierto a juego"],
       ["assets/img/catalog/commercial/curved-white-display-counter.webp","Curved white display counter with a gold-tone base","Mostrador expositor blanco curvo con base dorada"],
-      ["assets/img/catalog/commercial/gold-countertop-sign.webp","Gold-tone countertop sign with raised lettering","Rótulo dorado de mostrador con letras en relieve"],
       ["assets/img/projects/illuminated-dimensional-lettering.webp","Illuminated Diptyque lettering on a gold-tone panel","Letras iluminadas de Diptyque sobre panel dorado"],
       ["assets/img/projects/dimensional-lettering-workbench.webp","Dimensional letters being measured in the workshop","Medición de letras en relieve en el taller"],
       ["assets/img/catalog/commercial/purple-lit-display-wall-side.webp","Side view of a display wall with purple lighting","Vista lateral de un mueble expositor con iluminación morada"],
       ["assets/img/catalog/commercial/backlit-logo-wall.webp","Branded feature wall with illuminated lettering","Pared decorativa con logotipo y letras iluminadas"],
       ["assets/img/catalog/commercial/showroom-slat-wall.webp","Slatted reception wall beside built-in cabinets","Pared de listones de recepción junto a gabinetes empotrados"],
-      ["assets/img/catalog/commercial/showroom-logo-detail.webp","Vicent & Gabinet sign on a slatted wood wall","Rótulo de Vicent & Gabinet sobre pared de listones de madera"],
       ["assets/img/catalog/commercial/digital-fabrication-layout.webp","Fabrication layout open on a workshop laptop","Diseño de fabricación en una computadora del taller"]
     ]
   };
@@ -693,13 +691,15 @@
     return null;
   }
 
+  const hiddenCatalogPhotos = new Set(['assets/img/catalog/commercial/15.jpg']);
+
   async function scan(cat) {
     let i = 1, miss = 0;
     while (miss < MAX_MISS && i <= MAX_PHOTOS) {
       const nums = Array.from({ length: BATCH }, (_, k) => i + k);
       const found = await Promise.all(nums.map(n => findPhoto(cat, n)));
       for (const url of found) {
-        if (url) { miss = 0; if (!photos[cat].includes(url)) photos[cat].push(url); }
+        if (url) { miss = 0; if (!hiddenCatalogPhotos.has(url) && !photos[cat].includes(url)) photos[cat].push(url); }
         else if (++miss >= MAX_MISS) break;
       }
       i += BATCH;
