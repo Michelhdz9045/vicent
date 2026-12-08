@@ -709,8 +709,20 @@
     }
   }
 
+  // Keep existing image files; feature these three at the start of the portfolio.
+  const featuredCommercialAlt = new Map([
+    ['assets/img/catalog/commercial/17.jpg', { en: 'Illuminated Johnnie Walker holiday display', es: 'Exhibidor navideño iluminado de Johnnie Walker' }],
+    ['assets/img/catalog/commercial/01.jpg', { en: 'Time to Drive event display with illuminated shelving', es: 'Exhibidor para el evento Time to Drive con estantes iluminados' }],
+    ['assets/img/catalog/commercial/19.jpg', { en: 'Acqua di Parma counter and illuminated retail display', es: 'Mostrador y exhibidor iluminado de Acqua di Parma' }],
+  ]);
+  const featuredCommercial = [...featuredCommercialAlt.keys()];
+
   function list() {
-    return current === 'all' ? [...photos.residential, ...photos.commercial] : photos[current];
+    if (current === 'residential') return photos.residential;
+    const remainingCommercial = photos.commercial.filter(src => !featuredCommercialAlt.has(src));
+    return current === 'all'
+      ? [...featuredCommercial, ...photos.residential, ...remainingCommercial]
+      : [...featuredCommercial, ...remainingCommercial];
   }
 
   function photoAlt(src) {
@@ -718,7 +730,7 @@
     const category = lang === 'es'
       ? (residential ? 'Proyecto residencial' : 'Proyecto comercial')
       : (residential ? 'Residential project' : 'Commercial project');
-    return portfolioAlt.get(src)?.[lang] ?? featuredAlt.get(src) ?? (category + ' – Vicent & Gabinet');
+    return featuredCommercialAlt.get(src)?.[lang] ?? portfolioAlt.get(src)?.[lang] ?? featuredAlt.get(src) ?? (category + ' – Vicent & Gabinet');
   }
 
   function render() {
