@@ -628,7 +628,62 @@
   const moreBtn = document.getElementById('loadMore');
   const featuredResidential = [...document.querySelectorAll('#residential-projects img')];
   const featuredAlt = new Map(featuredResidential.map(img => [img.getAttribute('src').slice(1), img.alt]));
+  const portfolioPhotos = {
+    residential: [
+      ["assets/img/catalog/residential/light-wood-kitchen.webp","Kitchen with light wood-grain cabinets and stainless-steel appliances","Cocina con gabinetes de madera clara y electrodomésticos de acero inoxidable"],
+      ["assets/img/catalog/residential/white-kitchen-and-dining.webp","White kitchen with an adjacent dining area","Cocina blanca junto al comedor"],
+      ["assets/img/catalog/residential/kitchen-peninsula.webp","Kitchen with cream cabinets and a peninsula","Cocina con gabinetes crema y península"],
+      ["assets/img/catalog/residential/white-and-oak-kitchen.webp","Kitchen with white upper cabinets and light wood base cabinets","Cocina con gabinetes superiores blancos e inferiores de madera clara"],
+      ["assets/img/catalog/residential/wood-pantry-wall.webp","Floor-to-ceiling wood cabinetry next to a dining table","Gabinetes de madera hasta el techo junto a la mesa del comedor"],
+      ["assets/img/catalog/residential/light-wood-sculptural-chair.webp","Sculptural chair in light wood","Silla escultórica de madera clara"],
+      ["assets/img/catalog/residential/dark-wood-sculptural-chair.webp","Sculptural chair in dark wood","Silla escultórica de madera oscura"],
+      ["assets/img/catalog/residential/interior-layout-renderings.webp","Two 3D views of a residential interior layout","Dos vistas 3D de una distribución residencial"],
+      ["assets/img/catalog/residential/residential-floor-plan.webp","Floor plan showing a kitchen, bedroom and bathroom","Plano con cocina, dormitorio y baño"]
+    ],
+    commercial: [
+      ["assets/img/projects/illuminated-perfume-display-wall.webp","Illuminated Diptyque display wall with shelving","Mueble expositor iluminado de Diptyque con estantes"],
+      ["assets/img/projects/arched-commercial-wall-units.webp","Commercial countertop and arched shelving during installation","Mostrador comercial y estantes arqueados durante la instalación"],
+      ["assets/img/projects/freestanding-wood-display.webp","Freestanding wood display with shelving and a brass-tone base","Exhibidor de madera con estantes y base de tono latón"],
+      ["assets/img/projects/illuminated-watch-display.webp","Backlit countertop display for watches","Exhibidor de relojes con iluminación posterior"],
+      ["assets/img/catalog/commercial/showroom-reception.webp","Vicent & Gabinet reception with a slatted wood wall and custom cabinets","Recepción de Vicent & Gabinet con pared de listones y gabinetes a medida"],
+      ["assets/img/catalog/commercial/white-and-red-retail-counter.webp","Long retail counter with white shelves and a red end panel","Mostrador comercial largo con estantes blancos y panel lateral rojo"],
+      ["assets/img/projects/blue-freestanding-display.webp","Freestanding blue retail shelving unit","Estantería comercial azul independiente"],
+      ["assets/img/projects/illuminated-counter-shelving.webp","Wood display counter with illuminated shelves","Mostrador expositor de madera con estantes iluminados"],
+      ["assets/img/catalog/commercial/arched-cabinetry-in-progress.webp","Arched shelving above black base cabinets during installation","Estantes arqueados sobre gabinetes negros durante la instalación"],
+      ["assets/img/projects/paneled-counter-workshop.webp","White paneled counter in the workshop","Mostrador blanco con paneles en el taller"],
+      ["assets/img/catalog/commercial/perfume-display-in-workshop.webp","Diptyque shelving illuminated in the workshop","Estantería iluminada de Diptyque en el taller"],
+      ["assets/img/projects/bottle-presentation-display.webp","Mirrored display with individual bottle stands","Exhibidor espejado con bases individuales para botellas"],
+      ["assets/img/catalog/commercial/mirrored-bottle-display-detail.webp","Detail of a mirrored bottle display and its individual bases","Detalle del expositor espejado y sus bases individuales para botellas"],
+      ["assets/img/projects/clear-bowl-holder.webp","Clear acrylic stand holding metal bowls","Soporte de acrílico transparente con recipientes metálicos"],
+      ["assets/img/catalog/commercial/watch-display-in-workshop.webp","Angled view of a lit watch display in the workshop","Vista en ángulo de un exhibidor iluminado para relojes en el taller"],
+      ["assets/img/catalog/commercial/illuminated-perfume-bottle-display.webp","Illuminated Libre perfume bottle display","Exhibidor iluminado del perfume Libre"],
+      ["assets/img/catalog/commercial/blue-display-with-lights.webp","Blue display shelving with lights along the top","Estantería azul con luces en la parte superior"],
+      ["assets/img/catalog/commercial/orange-and-blue-display.webp","Tall orange shelving unit with a blue header","Exhibidor alto naranja con cabecera azul"],
+      ["assets/img/catalog/commercial/white-paneled-counter-side.webp","Side view of a white paneled counter in the workshop","Vista lateral de un mostrador blanco con paneles en el taller"],
+      ["assets/img/catalog/commercial/white-paneled-counter-pair.webp","Two white paneled counters in the workshop","Dos mostradores blancos con paneles en el taller"],
+      ["assets/img/catalog/commercial/orange-upholstered-banquette.webp","Curved orange banquette with channel upholstery","Banco curvo naranja con tapizado acanalado"],
+      ["assets/img/catalog/commercial/white-pedestal-and-display.webp","White display pedestal and matching open shelving unit","Pedestal blanco y estante abierto a juego"],
+      ["assets/img/catalog/commercial/curved-white-display-counter.webp","Curved white display counter with a gold-tone base","Mostrador expositor blanco curvo con base dorada"],
+      ["assets/img/catalog/commercial/gold-countertop-sign.webp","Gold-tone countertop sign with raised lettering","Rótulo dorado de mostrador con letras en relieve"],
+      ["assets/img/projects/illuminated-dimensional-lettering.webp","Illuminated Diptyque lettering on a gold-tone panel","Letras iluminadas de Diptyque sobre panel dorado"],
+      ["assets/img/projects/dimensional-lettering-workbench.webp","Dimensional letters being measured in the workshop","Medición de letras en relieve en el taller"],
+      ["assets/img/catalog/commercial/purple-lit-display-wall.webp","Display wall with a screen and purple-lit shelves","Mueble expositor con pantalla y estantes iluminados en morado"],
+      ["assets/img/catalog/commercial/purple-lit-display-wall-side.webp","Side view of a display wall with purple lighting","Vista lateral de un mueble expositor con iluminación morada"],
+      ["assets/img/catalog/commercial/backlit-logo-wall.webp","Branded feature wall with illuminated lettering","Pared decorativa con logotipo y letras iluminadas"],
+      ["assets/img/catalog/commercial/showroom-slat-wall.webp","Slatted reception wall beside built-in cabinets","Pared de listones de recepción junto a gabinetes empotrados"],
+      ["assets/img/catalog/commercial/showroom-logo-detail.webp","Vicent & Gabinet sign on a slatted wood wall","Rótulo de Vicent & Gabinet sobre pared de listones de madera"],
+      ["assets/img/catalog/commercial/cnc-machine-workshop.webp","CNC machine in the fabrication workshop","Máquina CNC en el taller de fabricación"],
+      ["assets/img/catalog/commercial/digital-fabrication-layout.webp","Fabrication layout open on a workshop laptop","Diseño de fabricación en una computadora del taller"]
+    ]
+  };
+  const portfolioAlt = new Map();
   const photos = { residential: [...featuredAlt.keys()], commercial: [] };
+  for (const cat of CATS) {
+    for (const [src, en, es] of portfolioPhotos[cat]) {
+      photos[cat].push(src);
+      portfolioAlt.set(src, { en, es });
+    }
+  }
   let current = 'all', shown = PAGE, lbList = [], lbIdx = 0, scanning = true, lang = 'en';
 
   const tryLoad = url => new Promise(r => { const im = new Image(); im.onload = () => r(true); im.onerror = () => r(false); im.src = url; });
@@ -662,6 +717,14 @@
     return current === 'all' ? [...photos.residential, ...photos.commercial] : photos[current];
   }
 
+  function photoAlt(src) {
+    const residential = src.includes('/residential/');
+    const category = lang === 'es'
+      ? (residential ? 'Proyecto residencial' : 'Proyecto comercial')
+      : (residential ? 'Residential project' : 'Commercial project');
+    return portfolioAlt.get(src)?.[lang] ?? featuredAlt.get(src) ?? (category + ' – Vicent & Gabinet');
+  }
+
   function render() {
     const all = list();
     const vis = all.slice(0, shown);
@@ -671,7 +734,7 @@
       const img = document.createElement('img');
       img.loading = 'lazy';
       img.src = src;
-      img.alt = featuredAlt.get(src) ?? ((src.includes('/residential/') ? 'Residential project' : 'Commercial project') + ' – Vicent & Gabinet');
+      img.alt = photoAlt(src);
       b.appendChild(img);
       b.onclick = () => openLb(all, idx);
       gal.appendChild(b);
@@ -691,18 +754,25 @@
   document.querySelectorAll('#filters button').forEach(b => b.onclick = () => applyFilter(b.dataset.f));
   document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => applyFilter(a.dataset.go)));
 
+  render();
   Promise.all(CATS.map(scan)).then(() => {
     scanning = false; loadingMsg.style.display = 'none'; render();
     // Portada de cada tarjeta Residencial/Comercial = su primera foto
     document.querySelectorAll('.world[data-cover]').forEach(w => {
-      const first = photos[w.dataset.cover][0];
+      const categoryPhotos = photos[w.dataset.cover];
+      const first = categoryPhotos.find(src => !portfolioAlt.has(src)) ?? categoryPhotos[0];
       if (first) w.querySelector('.cover').style.backgroundImage = 'url(' + first + ')';
     });
   });
 
   // Lightbox con anterior / siguiente
   const lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCtr = document.getElementById('lbCtr');
-  function showLb() { lbImg.src = lbList[lbIdx]; lbCtr.textContent = (lbIdx + 1) + ' / ' + lbList.length; }
+  function showLb() {
+    const src = lbList[lbIdx];
+    lbImg.src = src;
+    lbImg.alt = photoAlt(src);
+    lbCtr.textContent = (lbIdx + 1) + ' / ' + lbList.length;
+  }
   function openLb(arr, i) { lbList = arr; lbIdx = i; showLb(); lb.classList.add('on'); }
   function step(d) { lbIdx = (lbIdx + d + lbList.length) % lbList.length; showLb(); }
   lb.querySelector('.prev').onclick = e => { e.stopPropagation(); step(-1); };
